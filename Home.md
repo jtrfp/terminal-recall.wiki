@@ -6,35 +6,37 @@ Intermittently active. Not ready for general public.
   * LevelTestStatus
   * [MilestonesTODO]
   * HardwareCompatStats
-||*Feature*||*Status*||
-||On par with original game||no||
-||Playable start to finish||no||
-||Playable through level||no||
-||Player telemetry||no||
-||Loading Screen||no||
-||Briefings||no||
-||Music||no||
-||SFX||no||
-||Terrain rendering||yes||
-||Model rendering||yes||
-||Animated models||yes||
-||Model placement||yes||
-||Model Orientation||Partial||
-||AI||Partial||
-||Tunnels||Partial||
-||Tunnel obstructions||yes||
-||Tunnel obstruction collision||no||
-||Enemies in tunnel||yes||
-||Tunnel wall collision||no||
-||Collision with ground||no||
-||Collision with objects||no||
-||Projectiles||no||
-||Line Segments||yes||
-||Programmable shaders||yes||
-||Sky||yes||
-||Terrain looping||yes||
-||Multiplayer||no||
-||Gamepad support||no||
+
+||*Feature*|*Status*|
+| --- | --- | --- |
+	|On par with original game|no|
+	|Playable start to finish|no|
+	|Playable through level|no|
+	|Player telemetry|no|
+	|Loading Screen|no|
+	|Briefings|no|
+	|Music|no|
+	|SFX|no|
+	|Terrain rendering|yes|
+	|Model rendering|yes|
+	|Animated models|yes|
+	|Model placement|yes|
+	|Model Orientation|Partial|
+	|AI|Partial|
+	|Tunnels|Partial|
+	|Tunnel obstructions|yes|
+	|Tunnel obstruction collision|no|
+	|Enemies in tunnel|yes|
+	|Tunnel wall collision|no|
+	|Collision with ground|no|
+	|Collision with objects|no|
+	|Projectiles|no|
+	|Line Segments|yes|
+	|Programmable shaders|yes|
+	|Sky|yes|
+	|Terrain looping|yes|
+	|Multiplayer|no|
+	|Gamepad support|no|
 
 ##Prerequisites
   * One or more legally-obtained POD file(s) from an original TV/Fury3 game, or a third-party. 
