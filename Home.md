@@ -49,7 +49,6 @@ The following outside libraries, projects, and documentation are used in the dev
   * JOGL and JOGAmp
   * Java Terminal Reality File Parsers (jTRFP)
   * Capacitor Font by Typodermic Fonts (http://typodermicfonts.com/)
-  * AspectJ runtime
   * Apache Commons Math
   * Java Format Description Toolkit (jFDT)
   * REWiki (http://rewiki.regengedanken.de/wiki/Main_Page)
