@@ -12,7 +12,7 @@ Intermittently active. Not ready for general public.
 	|On par with original game|no|
 	|Playable start to finish|no|
 	|Playable through level|no|
-	|Player telemetry|no|
+	|Player telemetry|yes|
 	|Loading Screen|no|
 	|Briefings|no|
 	|Music|no|
@@ -21,16 +21,16 @@ Intermittently active. Not ready for general public.
 	|Model rendering|yes|
 	|Animated models|yes|
 	|Model placement|yes|
-	|Model Orientation|Partial|
+	|Model Orientation|yes|
 	|AI|Partial|
-	|Tunnels|Partial|
+	|Tunnels|yes|
 	|Tunnel obstructions|yes|
-	|Tunnel obstruction collision|no|
+	|Tunnel obstruction collision|yes|
 	|Enemies in tunnel|yes|
-	|Tunnel wall collision|no|
-	|Collision with ground|no|
-	|Collision with objects|no|
-	|Projectiles|no|
+	|Tunnel wall collision|yes|
+	|Collision with ground|yes|
+	|Collision with objects|yes|
+	|Projectiles|yes|
 	|Line Segments|yes|
 	|Programmable shaders|yes|
 	|Sky|yes|
@@ -55,7 +55,7 @@ The following outside libraries, projects, and documentation are used in the dev
   * REWiki (http://rewiki.regengedanken.de/wiki/Main_Page)
 
 ##Disclaimer
-This project and its contributors are not affiliated with nor represent Microsoft,  Apogee Software Ltd. (3DRealms) or Terminal Reality Inc. Terminal Recall is not supported by any of the aforementioned. Fury3, Terminal Velocity, and their original content are property of Terminal Reality Inc.
+This project and its contributors are not affiliated with nor represent Microsoft,  Apogee Software Ltd. (3DRealms) or Terminal Reality Inc. Terminal Recall is not supported by any of the aforementioned. Terminal Velocity, and their original content are property of Terminal Reality Inc.
 
 ##Trademarks
 Microsoft is a registered trademark of the Microsoft Corporation.
