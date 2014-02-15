@@ -11,7 +11,7 @@ Intermittently active. Not ready for general public.
 | --- | --- | --- |
 	|On par with original game|no|
 	|Playable start to finish|no|
-	|Playable through level|no|
+	|Playable through level|yes|
 	|Player telemetry|yes|
 	|Loading Screen|no|
 	|Briefings|no|
