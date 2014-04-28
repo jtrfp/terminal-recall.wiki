@@ -9,5 +9,16 @@ Discard N NAV entries at start, not including START. Good for debugging boss. No
 Overrides start point for player. N coordinate is in modern units.
 
 ###-Dorg.jtrfp.trcl.godMode=B
-B is true or false, case-insensitive.
 Player is permanently indestructible.
+
+### -Dorg.jtrfp.trcl.allAmmo=B
+Maximum ammo. Defaults to false.
+
+### -Dorg.jtrfp.trcl.core.useNewTexturing=B
+Use new texturing system. Currently defaults to false.
+
+### -Dorg.jtrfp.trcl.core.RenderList.backfaceCulling=B
+Enable backface culling. Defaults to true.
+
+### -Dorg.jtrfp.trcl.bypassConfigure=B
+Bypass auto-configure on startup. Defaults to false.
