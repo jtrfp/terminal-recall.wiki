@@ -2,6 +2,9 @@
 I = Integer
 B = Boolean 'true' or 'false' (no quotes)
 
+### -Dorg.jtrfp.trcl.Renderer.unmapTextureBuffer=B
+Unmap the texture buffer prior to rendering, default 'true.' Ensures proper rendering at performance cost.
+
 ### -Dorg.jtrfp.trcl.flow.Mission.skipNavs=I
 Discard N NAV entries at start, not including START. Good for debugging boss. Note that this will not properly set chamber or boss states.
 
