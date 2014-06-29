@@ -1,18 +1,18 @@
-##How to run the pre-built alpha-test versions of Terminal Recall
+##How to run Terminal Recall
 
-* Obtain one of the test .zips from the Downloads section
-* Unzip it to your your local drive; be sure to maintain the directory structure therein when unzipping.
-* In the unzipped directory there should be a .jar file named RunMe or something like it.
 * Figure out the locations of your Fury3/TV POD files. For Fury3, you need both FURY3.POD and STARTUP.POD.
 * Execute: java -Dorg.jtrfp.trcl.flow.Game.skipToLevel=[levelFile].LVL -jar RunMe.jar [path to STARTUP.POD] [path to additional .POD] [...]
 
-Example: java -Dorg.jtrfp.trcl.flow.Game.skipToLevel=EGYPT.LVL -jar RunMe.jar "/home/chuck/pods/STARTUP.POD" "/home/chuck/pods/FURY3.POD"
+Example: 
+> java -Dorg.jtrfp.trcl.flow.Game.skipToLevel=EGYPT.LVL -jar RunMe.jar "/home/chuck/pods/STARTUP.POD" "/home/chuck/pods/FURY3.POD"
+
 ... to play the first level of Sebek.
 
-java -jar RunMe.jar "/home/chuck/pods/STARTUP.POD" "/home/chuck/pods/FURY3.POD"
+> java -jar RunMe.jar "/home/chuck/pods/STARTUP.POD" "/home/chuck/pods/FURY3.POD"
+
 ... to play Fury3 from the beginning.
 
-If you get a 'permission denied' error in linux, execute chmod +x RunMe.jar
+If you get a 'permission denied' error in linux, execute `chmod +x RunMe.jar`
 
 The order of the PODs isn't important. If using FURY3.POD or TV.POD you need not specify the 'skipToLevel' property as it should figure it out automatically and start at the beginning but you can specify it if you'd like to skip anyway. The name of the LVL to run from the POD files is generally all caps with no directory markings on it.
 
