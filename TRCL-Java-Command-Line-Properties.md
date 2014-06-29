@@ -25,3 +25,6 @@ Enable backface culling. Defaults to true.
 
 ### -Dorg.jtrfp.trcl.bypassConfigure=B
 Bypass auto-configure on startup. Defaults to false.
+
+### -Dorg.jtrfp.trcl.dbg.waitForProfiler=B
+Dialog box to pause startup so that a profiler can be connected beforehand. Defaults to false.
