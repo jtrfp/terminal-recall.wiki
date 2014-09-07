@@ -1,11 +1,7 @@
 An unofficial engine remake for Terminal Velocity and Fury3 written in Java. It aims to accept POD files for the original games (or third-party creations) and play them with updated graphics and sound, similar to the way [Spring RTS](http://springrts.com/)  enhances the [Total Annihilation](http://en.wikipedia.org/wiki/Total_Annihilation) game.
 
 ##Status
-Intermittently active. Not ready for general public.
-  * HowToRun
-  * LevelTestStatus
-  * [MilestonesTODO]
-  * HardwareCompatStats
+Active. Not ready for general public.
 
 ||*Feature*|*Status*|
 | --- | --- | --- |
@@ -13,8 +9,8 @@ Intermittently active. Not ready for general public.
 	|Playable start to finish|no|
 	|Playable through level|yes|
 	|Player telemetry|yes|
-	|Loading Screen|no|
-	|Briefings|no|
+	|Loading Screen|yes|
+	|Briefings|yes|
 	|Music|no|
 	|SFX|no|
 	|Terrain rendering|yes|
