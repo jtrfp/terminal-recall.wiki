@@ -9,6 +9,7 @@ As development continues most of these issues will fix and a few might get worse
 			Radeon HD 5570|Ubuntu 12.10/fglrx|Good|
 			Radeon HD 7670M|??|Good|
 			Intel HD 4000|Windows|Rendering Problems|
+			Intel HD 4000|Linux|Won't Run|
 			Any|Mac OS|[Won't Run](http://renderingpipeline.com/2012/04/sad-state-of-opengl-on-macos-x/)|
 
 
