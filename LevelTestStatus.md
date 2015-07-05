@@ -73,9 +73,9 @@ As the engine undergoes development these levels may break. If you find a break 
 			|WATER.LVL|Good|
 			|WATER2.LVL|Good|
 			|WATER3.LVL|Good|
-			|ASTMINE.LVL|Issue 38|
-			|ASTMINE2.LVL|Issue 38|
-			|ASTMINE3.LVL|Issue 38|
+			|ASTMINE.LVL|Good|
+			|ASTMINE2.LVL|Good|
+			|ASTMINE3.LVL|Good|
 			|CITY.LVL|Good|
 			|CITY2.LVL|Good|
 			|CITY3.LVL|Good|
