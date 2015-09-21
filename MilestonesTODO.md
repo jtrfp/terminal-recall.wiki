@@ -5,7 +5,7 @@ Given in order of top priority to least
   * ~~Reasonable nVIDIA support for <4 years old~~
   * Load all official valid`*` TV/Fury3 BINs
   * ~~Player starts at correct start point and orientation~~
-  * Map window
+  * ~~Map window~~
   * ~~Player HUD/Status/Crosshairs~~
   * Integrate model scale into matrices to free up packed bits
   * ~~Proper orientation of world objects~~
@@ -34,7 +34,7 @@ Given in order of top priority to least
 
 ### Milestone: Game is playable
   * Formalize debug/log system
-  * GUI for loading PODs
+  * ~~GUI for loading PODs~~
   * Save default pods to settings file
   * ~~Loading screen~~
   * ~~Briefing screens~~
@@ -42,8 +42,7 @@ Given in order of top priority to least
   * ~~Backface removal in models~~
   * ~~Improve loading time~~
   * Light sources
-  * SVN-based installer/updater .JAR
-   * JNLP?
+  * Git-based installer/updater .JAR
 
 ### Milestone: Game is on-par to original
   * Auto-search for PODs
