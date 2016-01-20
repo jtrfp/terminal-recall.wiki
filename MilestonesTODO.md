@@ -15,19 +15,19 @@ Given in order of top priority to least
   * ~~Collision detection with objects~~
   * ~~Collision detection with ground~~
   * ~~Collision detection with tunnel~~
-  * Tunnels properly work, separate tunnel/terrain modes
+  * ~~Tunnels properly work, separate tunnel/terrain modes~~
   * ~~Terrain looping~~
   * ~~Terrain mirroring mode~~
   * Sound
    * SFX
-   * .MOD music
-  * Gamepad support
+   * ~~.MOD music~~
+  * ~~Gamepad support~~
   * ~~Mission objectives~~
   * Multiple view support
   * ~~Level playable start to finish~~
   * ~~Levels load / clear GPU cleanly between levels~~
   * Save games (java bean format)
-  * Welcome screen and music like in Fury3
+  * ~~Welcome screen and music like in Fury3~~
   * ~~Player setup dialogs~~
   * Game playable start to finish
   * Game is proof for file parsers
@@ -35,14 +35,13 @@ Given in order of top priority to least
 ### Milestone: Game is playable
   * Formalize debug/log system
   * ~~GUI for loading PODs~~
-  * Save default pods to settings file
+  * ~~Save default pods to settings file~~
   * ~~Loading screen~~
   * ~~Briefing screens~~
   * Cutscenes
   * ~~Backface removal in models~~
   * ~~Improve loading time~~
   * Light sources
-  * Git-based installer/updater .JAR
 
 ### Milestone: Game is on-par to original
   * Auto-search for PODs
@@ -54,7 +53,7 @@ Given in order of top priority to least
   * Volumetric clouds / Fog
   * Transparency-block parallax mapping, especially on terrain edges
   * Water gloss and animation
-  * Sound rendering engine
+  * ~~Sound rendering engine~~
   * Extension system for 3rd party replacement models
    * BIN
    * 3ds?
