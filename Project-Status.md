@@ -29,5 +29,5 @@ Active. Not ready for general public.
 	|Sky|yes|
 	|Terrain looping|yes|
 	|Multiplayer|no|
-	|Gamepad support|no|
+	|Gamepad support|yes|
 
