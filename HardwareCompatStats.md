@@ -8,9 +8,9 @@ As development continues most of these issues will fix and a few might get worse
 			GeForce GT 620|Ubuntu 14.10/PPA Drivers|Good|
 			Radeon HD 5570|Ubuntu 14.04/fglrx|Good|
 			Radeon HD 7670M|??|Good|
-			Intel HD 4000|Windows|Rendering Problems|
+			Intel HD 4000|Windows|[Unknown]|
 			Intel HD 4000|Linux|[Unknown]|
-                        Intel HD 4600|01.org driver|Rendering Problems|
+                        Intel HD 4600|01.org driver|Good|
 			Any|Mac OS|[Unknown]|
 
 
