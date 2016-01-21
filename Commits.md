@@ -1,16 +1,14 @@
-## Emojis in commits
-Emojis are used a the beginning of a commit title to summarize the nature of a commit. There may be more than one emoji in a commit title.
+## Symbols in commits
+Unicode symbols are used at the beginning of a commit title to summarize the nature of a commit. There may be more than one symbol in a commit title.
 
-:bug: Bugfix
+✔ Bugfix
 
-:running: Optimization
+➶ Optimization
 
-:lock: Security-related
+⟴ Addition or expansion
 
-:heavy_plus_sign: Addition or expansion
+⎘ Refactoring, reorganization.
 
-:memo: Refactoring, reorganization.
+⚠ May be unstable or un-runnable
 
-:warning: May be unstable or un-runnable
-
-:put_litter_in_its_place: Code cleanup, omission, deprecation
+❎ Code cleanup, omission, deprecation
