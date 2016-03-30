@@ -2,9 +2,6 @@
 I = Integer
 B = Boolean 'true' or 'false' (no quotes)
 
-### -Dorg.jtrfp.trcl.Renderer.unmapTextureBuffer=B
-Unmap the texture buffer prior to rendering, default 'true.' Ensures proper rendering at performance cost.
-
 ### -Dorg.jtrfp.trcl.flow.Mission.skipNavs=I
 Discard N NAV entries at start, not including START. Good for debugging boss. Note that this will not properly set chamber or boss states.
 
@@ -16,9 +13,6 @@ Player is permanently indestructible.
 
 ### -Dorg.jtrfp.trcl.allAmmo=B
 Maximum ammo. Defaults to false.
-
-### -Dorg.jtrfp.trcl.core.useNewTexturing=B
-Use new texturing system. Currently defaults to false.
 
 ### -Dorg.jtrfp.trcl.core.RenderList.backfaceCulling=B
 Enable backface culling. Defaults to true.
