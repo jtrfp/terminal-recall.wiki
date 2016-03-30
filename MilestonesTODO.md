@@ -19,11 +19,11 @@ Given in order of top priority to least
   * ~~Terrain looping~~
   * ~~Terrain mirroring mode~~
   * Sound
-   * SFX
+   * ~~SFX~~
    * ~~.MOD music~~
   * ~~Gamepad support~~
   * ~~Mission objectives~~
-  * Multiple view support
+  * ~~Multiple view support~~
   * ~~Level playable start to finish~~
   * ~~Levels load / clear GPU cleanly between levels~~
   * Save games (java bean format)
@@ -45,18 +45,21 @@ Given in order of top priority to least
 
 ### Milestone: Game is on-par to original
   * Auto-search for PODs
-  * Load-and-cache .PODs during play
+  * Lazy Loading
+   * Lazy terrain setup
+   * Lazy release
   * Integrate remakes from lllACRYONlll and Scott B
   * Integrate new SFX from lllACRYONlll
-  * Support outside music for game w/ config screen
   * Algorithmic texture improvement
   * Volumetric clouds / Fog
   * Transparency-block parallax mapping, especially on terrain edges
   * Water gloss and animation
   * ~~Sound rendering engine~~
-  * Extension system for 3rd party replacement models
-   * BIN
-   * 3ds?
+  * Extension system
+   * Model Override
+    * BIN
+    * 3ds?
+   * Music/SFX Override
   * Hack features
    * Override/Swap models Fury3-TV-MTMx-Hellbender
    * Physics modification
@@ -67,6 +70,5 @@ Given in order of top priority to least
    * Make available for use by MTMx project?
   * Hellbender support
   * Surround support
-   * Surround music
 
 `*` there may be some incomplete "lost" files and levels in the official game which could hypothetically be run but it is low-priority.
