@@ -16,6 +16,7 @@ Given in order of top priority to least
   * ~~Collision detection with ground~~
   * ~~Collision detection with tunnel~~
   * ~~Tunnels properly work, separate tunnel/terrain modes~~
+   * Lightweight tunnels/portals for improved performance
   * ~~Terrain looping~~
   * ~~Terrain mirroring mode~~
   * Sound
@@ -33,6 +34,8 @@ Given in order of top priority to least
   * Game is proof for file parsers
 
 ### Milestone: Game is playable
+  * GL ES 2 Support
+   * Raspberry Pi
   * Formalize debug/log system
   * ~~GUI for loading PODs~~
   * ~~Save default pods to settings file~~
@@ -47,7 +50,7 @@ Given in order of top priority to least
   * Auto-search for PODs
   * Lazy Loading
    * Lazy terrain setup
-   * Lazy release
+   * ~~Lazy release~~
   * Integrate remakes from lllACRYONlll and Scott B
   * Integrate new SFX from lllACRYONlll
   * Algorithmic texture improvement
