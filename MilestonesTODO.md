@@ -27,7 +27,7 @@ Given in order of top priority to least
   * ~~Multiple view support~~
   * ~~Level playable start to finish~~
   * ~~Levels load / clear GPU cleanly between levels~~
-  * Save games (java bean format)
+  * ~~Save games (java bean format)~~
   * ~~Welcome screen and music like in Fury3~~
   * ~~Player setup dialogs~~
   * Game playable start to finish
