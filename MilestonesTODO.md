@@ -7,7 +7,6 @@ Given in order of top priority to least
   * ~~Player starts at correct start point and orientation~~
   * ~~Map window~~
   * ~~Player HUD/Status/Crosshairs~~
-  * Integrate model scale into matrices to free up packed bits
   * ~~Proper orientation of world objects~~
   * ~~Correct player movement and controls~~
   * All objects have approximately correct AI
