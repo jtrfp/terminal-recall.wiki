@@ -1,14 +1,14 @@
-##Key
+## Key
 I = Integer
 B = Boolean 'true' or 'false' (no quotes)
 
 ### -Dorg.jtrfp.trcl.flow.Mission.skipNavs=I
 Discard N NAV entries at start, not including START. Good for debugging boss. Note that this will not properly set chamber or boss states.
 
-###-Dorg.jtrfp.trcl.startX=I   "".startY=I, "".startZ=I
+### -Dorg.jtrfp.trcl.startX=I   "".startY=I, "".startZ=I
 Overrides start point for player. N coordinate is in modern units.
 
-###-Dorg.jtrfp.trcl.godMode=B
+### -Dorg.jtrfp.trcl.godMode=B
 Player is permanently indestructible.
 
 ### -Dorg.jtrfp.trcl.allAmmo=B
