@@ -29,6 +29,7 @@ Given in order of top priority to least
   * ~~Save games (java bean format)~~
   * ~~Welcome screen and music like in Fury3~~
   * ~~Player setup dialogs~~
+  * Shadows
   * Game playable start to finish
   * Game is proof for file parsers
 
