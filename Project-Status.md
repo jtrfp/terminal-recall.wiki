@@ -1,7 +1,7 @@
 Active. Not ready for general public.
 
-||*Feature*|*Status*|
-| --- | --- | --- |
+|*Feature*|*Status*|
+| --- | --- |
 |On par with original game|no|
 |Playable start to finish|yes|
 |Playable through level|yes|
