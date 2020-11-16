@@ -30,4 +30,5 @@ Active. Not ready for general public.
 |Terrain looping|yes|
 |Multiplayer|no|
 |Gamepad support|yes|
+|Cheat Codes|no|
 
