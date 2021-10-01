@@ -11,7 +11,7 @@ As the engine undergoes development these levels may break. If you find a break 
 |ALIEN4.LVL|Tunnel|
 |ALIEN5.LVL|Tunnel|
 |ALIEN6.LVL|Good|
-|ARTIC.LVL|Recommended|
+|ARTIC.LVL|Good|
 |ARTIC1.LVL|Tunnel|
 |ARTIC2.LVL|Tunnel|
 |ARTIC3.LVL|Good|
@@ -26,7 +26,7 @@ As the engine undergoes development these levels may break. If you find a break 
 |BUGHUNT2.LVL|Tunnel|
 |BUGHUNT3.LVL|Good|
 |BUGHUNT6.LVL|Good|
-|CANYON.LVL|Good, Not Recommended|
+|CANYON.LVL|Good|
 |CANYON1.LVL|Tunnel|
 |CANYON2.LVL|Tunnel|
 |CANYON3.LVL|Good|
