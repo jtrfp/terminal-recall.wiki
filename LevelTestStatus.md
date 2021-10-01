@@ -51,7 +51,7 @@ As the engine undergoes development these levels may break. If you find a break 
 |MINE.LVL|Good|
 |MINE3.LVL|Good|
 |MINE6.LVL|Good|
-|MULTI1.LVL|Good|
+|MULTI1.LVL|Fails To Start|
 |MULTI2.LVL|Good|
 |MULTI3.LVL|Good|
 |MULTI4.LVL|Good|
