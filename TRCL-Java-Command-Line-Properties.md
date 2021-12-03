@@ -1,3 +1,5 @@
+**Command line arguments are being phased out and should not be relied upon.**
+
 ## Key
 I = Integer
 B = Boolean 'true' or 'false' (no quotes)
